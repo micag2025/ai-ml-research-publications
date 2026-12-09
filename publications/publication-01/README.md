@@ -13,8 +13,8 @@
 
 ## Publication files
 
-- [Original publication (PDF)](publication-01.pdf)
-- [Original publication (Markdown)](publication-01.md)
+- [Original publication (PDF)](AI_Powered_Customer_Support_Assistant_with_Anthropic_Claude.pdf)
+- [Original publication (Markdown)](publication-01.md)  DECIDE WHETHER THIS COULD BE EXCLUDED
 
 ---  
 
