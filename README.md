@@ -41,7 +41,7 @@ This section provides access to my AI and machine learning research publications
 
 ### Publication 5 – [LLM Engineering and Deployment Certification: PEFT of BART for Dialogue Summarization]
 
-- [Read original publication (PDF)](publications/publication-05/LLM_Engineering_and_Deployment_Certification_PEFT_of_BART_for_Dialogue_Summarization.pdf)
+- [Read original publication (PDF)](publications/publication-05/LLM_Engineering_and_Deployment_Certification_ PEFT_of_BART_for_Dialogue_Summarization.pdf)
 - [GitHub project repository](https://github.com/micag2025/llmed_certification_FineTuneFlow.git)
 - **Original Ready Tensor publication:** [Original publication URL](https://app.readytensor.ai/publications/llm-engineering-and-deployment-certification-peft-of-bart-for-dialogue-summarization-FRZ4ZyEHbobq)
 
