@@ -23,7 +23,7 @@ This section provides access to my AI and machine learning research publications
 
 ### Publication 2 – [Blockchain-Based Supply Chain Tracking System]
 
-- [Read original publication (PDF)](publications/publication-02/publication-02.pdf)
+- [Read original publication (PDF)](publications/publication-02/Blockchain_Based_Supply_Chain_Tracking_System.pdf)
 - [GitHub project repository](https://github.com/micag2025/Supply_Chain_project.git)
 - **Original Ready Tensor publication:** [Original publication URL](https://app.readytensor.ai/publications/blockchain-based-supply-chain-tracking-system-QuETAHw4czgP)
 
