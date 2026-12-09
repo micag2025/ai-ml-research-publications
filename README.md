@@ -29,7 +29,7 @@ This section provides access to my AI and machine learning research publications
 
 ### Publication 3 – [Designing a Safe Multi-Agent Developer Assistant with Google ADK]
 
-- [Read original publication (PDF)](publications/publication-02/publication-02.pdf)
+- [Read original publication (PDF)](publications/publication-03/Designing_a_Safe_Multi_Agent_Developer_Assistant_with_Google_ADK.pdf)
 - [GitHub project repository](https://github.com/micag2025/Toolkit_Google_ADK.git)
 - **Original Ready Tensor publication:** [Original publication URL](https://app.readytensor.ai/publications/designing-a-safe-multi-agent-developer-assistant-with-google-adk-ZOmQk5uBpON7)
 
