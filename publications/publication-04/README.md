@@ -4,24 +4,24 @@
 
 **Original publication platform:** Ready Tensor
 
-**Original publication URL:** [Original Ready Tensor URL]
+**Original publication URL:** [Original Ready Tensor URL](https://app.readytensor.ai/publications/deploy-and-monitor-peft-bart-for-dialogue-summarization-jQ901ceuAeJT)
 
-**Original publication date:** [Original date]
+**Original publication date:** Feb 19, 2026
 
-**Associated GitHub repository:** [GitHub repository URL]  
+**Associated GitHub repository:** [GitHub repository URL](https://github.com/ChibuTheDev/llmed_certification_model_deployment.git)  
 
 ---  
 
 ## Publication files
 
-- [Original publication (PDF)](publication-01.pdf)
-- [Original publication (Markdown)](publication-01.md)
+- [Original publication (PDF)](Deploy_and_Monitor_PEFT_BART_for_Dialogue_Summarization.pdf)
+- [Original publication (Markdown)](publication-01.md)  DECIDE WHETHER THIS SHOULD BE ENCLOSED
 
 ---  
 
 ## Migration note
 
-Originally published on Ready Tensor (original publication URL: [Original Ready Tensor URL]).
+Originally published on Ready Tensor (original publication URL: [Original Ready Tensor URL](https://app.readytensor.ai/publications/deploy-and-monitor-peft-bart-for-dialogue-summarization-jQ901ceuAeJT)).
 
 Following the announced discontinuation of the Ready Tensor platform in December 2026, this publication is being preserved on GitHub to maintain its accessibility and integrity.
 
