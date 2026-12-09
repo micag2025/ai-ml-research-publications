@@ -1,1 +1,30 @@
-# Designing a Safe Multi-Agent Developer Assistant with Google ADK
+# Designing a Safe Multi-Agent Developer Assistant with Google ADK  
+
+---  
+
+**Original publication platform:** Ready Tensor
+
+**Original publication URL:** [Original Ready Tensor URL](https://app.readytensor.ai/publications/designing-a-safe-multi-agent-developer-assistant-with-google-adk-ZOmQk5uBpON7)
+
+**Original publication date:** Jan 07, 2026  
+
+**Associated GitHub repository:** [GitHub repository URL](https://github.com/micag2025/Toolkit_Google_ADK.git)
+
+---  
+
+## Publication files
+
+- [Original publication (PDF)](publication-01.pdf)
+- [Original publication (Markdown)](publication-01.md)  DECIDE WHETHER THIS SHOULD BE ENCLOSED
+
+---  
+
+## Migration note
+
+Originally published on Ready Tensor (original publication URL: [Original Ready Tensor URL](https://app.readytensor.ai/publications/designing-a-safe-multi-agent-developer-assistant-with-google-adk-ZOmQk5uBpON7).
+
+Following the announced discontinuation of the Ready Tensor platform in December 2026, this publication is being preserved on GitHub to maintain its accessibility and integrity.
+
+The original publication has been retained in its submitted PDF and Markdown formats. Its original references and URLs have also been preserved, including hyperlinks to resources that may no longer be accessible following the platform's discontinuation.
+
+The preserved files are provided for historical reference and continued accessibility. The original publication content has not been modified.
