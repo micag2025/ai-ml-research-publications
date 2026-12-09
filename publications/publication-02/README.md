@@ -1,6 +1,6 @@
 # Blockchain-Based Supply Chain Tracking System  
 
-# [Original publication title]
+---  
 
 **Original publication platform:** Ready Tensor
 
