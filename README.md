@@ -1,1 +1,66 @@
-# Migrat_ReadyTensor_publications
+# Migrat_ReadyTensor_publications  
+
+# Welcome
+
+Hello! Welcome to my GitHub profile.
+
+As a Researcher, Data Analyst and Agentic AI Developer, I am currently collaborating with AI professionals across several digital platforms to design, manage, and deploy AI agent applications using Python. My work focuses on driving innovation while promoting responsible and ethical AI development.
+
+Here, you can find an overview of the open-source projects I have developed so far. I look forward to collaborating with AI professionals on real-world projects that leverage Python and AI technologies.
+
+## Research Publications
+
+This section provides access to my AI and machine learning research publications, originally published on Ready Tensor. The publications are preserved here in their original PDF format, together with links to their associated GitHub project repositories.
+
+> _Note_: Following the announced discontinuation of the Ready Tensor platform in December 2026, the original publications are being preserved on GitHub to maintain their accessibility and integrity. The original Ready Tensor URLs are retained as historical references to document the publication history of each work.
+
+### Publication 1 – [Original publication title]
+
+- [Read original publication (PDF)](publications/publication-01/publication-01.pdf)
+- [GitHub project repository](https://github.com/username/project-repository-01)
+- **Original Ready Tensor publication:** [Original publication URL](Ready-Tensor-URL)
+
+### Publication 2 – [Original publication title]
+
+- [Read original publication (PDF)](publications/publication-02/publication-02.pdf)
+- [GitHub project repository](https://github.com/username/project-repository-02)
+- **Original Ready Tensor publication:** [Original publication URL](Ready-Tensor-URL)
+
+### Publication 3 – [Original publication title]
+
+- [Read original publication (PDF)](publications/publication-02/publication-02.pdf)
+- [GitHub project repository](https://github.com/username/project-repository-02)
+- **Original Ready Tensor publication:** [Original publication URL](Ready-Tensor-URL)
+
+### Publication 4 – [Original publication title]
+
+- [Read original publication (PDF)](publications/publication-02/publication-02.pdf)
+- [GitHub project repository](https://github.com/username/project-repository-02)
+- **Original Ready Tensor publication:** [Original publication URL](Ready-Tensor-URL)
+
+### Publication 5 – [Original publication title]
+
+- [Read original publication (PDF)](publications/publication-02/publication-02.pdf)
+- [GitHub project repository](https://github.com/username/project-repository-02)
+- **Original Ready Tensor publication:** [Original publication URL](Ready-Tensor-URL)
+
+### Publication 6 – [Original publication title]
+
+- [Read original publication (PDF)](publications/publication-02/publication-02.pdf)
+- [GitHub project repository](https://github.com/username/project-repository-02)
+- **Original Ready Tensor publication:** [Original publication URL](Ready-Tensor-URL)
+
+### Publication 7 – [Original publication title]
+
+- [Read original publication (PDF)](publications/publication-02/publication-02.pdf)
+- [GitHub project repository](https://github.com/username/project-repository-02)
+- **Original Ready Tensor publication:** [Original publication URL](Ready-Tensor-URL)
+
+### Publication 8 – [Original publication title]
+
+- [Read original publication (PDF)](publications/publication-02/publication-02.pdf)
+- [GitHub project repository](https://github.com/username/project-repository-02)
+- **Original Ready Tensor publication:** [Original publication URL](Ready-Tensor-URL)
+
+
+
