@@ -33,17 +33,17 @@ This section provides access to my AI and machine learning research publications
 - [GitHub project repository](https://github.com/micag2025/Toolkit_Google_ADK.git)
 - **Original Ready Tensor publication:** [Original publication URL](https://app.readytensor.ai/publications/designing-a-safe-multi-agent-developer-assistant-with-google-adk-ZOmQk5uBpON7)
 
-### Publication 4 – [Original publication title]
+### Publication 4 – [Deploy and Monitor PEFT-BART for Dialogue Summarization]
 
 - [Read original publication (PDF)](publications/publication-02/publication-02.pdf)
-- [GitHub project repository](https://github.com/username/project-repository-02)
-- **Original Ready Tensor publication:** [Original publication URL](Ready-Tensor-URL)
+- [GitHub project repository](https://github.com/ChibuTheDev/llmed_certification_model_deployment.git)
+- **Original Ready Tensor publication:** [Original publication URL](https://app.readytensor.ai/publications/deploy-and-monitor-peft-bart-for-dialogue-summarization-jQ901ceuAeJT)
 
-### Publication 5 – [Original publication title]
+### Publication 5 – [LLM Engineering and Deployment Certification: PEFT of BART for Dialogue Summarization]
 
 - [Read original publication (PDF)](publications/publication-02/publication-02.pdf)
-- [GitHub project repository](https://github.com/username/project-repository-02)
-- **Original Ready Tensor publication:** [Original publication URL](Ready-Tensor-URL)
+- [GitHub project repository](https://app.readytensor.ai/publications/llm-engineering-and-deployment-certification-peft-of-bart-for-dialogue-summarization-FRZ4ZyEHbobq)
+- **Original Ready Tensor publication:** [Original publication URL](https://app.readytensor.ai/publications/llm-engineering-and-deployment-certification-peft-of-bart-for-dialogue-summarization-FRZ4ZyEHbobq)
 
 ### Publication 6 – [Original publication title]
 
