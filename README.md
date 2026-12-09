@@ -21,11 +21,11 @@ This section provides access to my AI and machine learning research publications
 - [GitHub project repository](https://github.com/micag2025/AI_Customer_Support_Assistant_Anthropic.git)
 - **Original Ready Tensor publication:** [Original publication URL](https://app.readytensor.ai/publications/ai-powered-customer-support-assistant-with-anthropic-claude-DZ4iE6vqqgEi8t5dMka1B)
 
-### Publication 2 – [Original publication title]
+### Publication 2 – [Blockchain-Based Supply Chain Tracking System]
 
 - [Read original publication (PDF)](publications/publication-02/publication-02.pdf)
-- [GitHub project repository](https://github.com/username/project-repository-02)
-- **Original Ready Tensor publication:** [Original publication URL](Ready-Tensor-URL)
+- [GitHub project repository](https://github.com/micag2025/Supply_Chain_project.git)
+- **Original Ready Tensor publication:** [Original publication URL](https://app.readytensor.ai/publications/blockchain-based-supply-chain-tracking-system-QuETAHw4czgP)
 
 ### Publication 3 – [Original publication title]
 
