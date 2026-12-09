@@ -27,11 +27,11 @@ This section provides access to my AI and machine learning research publications
 - [GitHub project repository](https://github.com/micag2025/Supply_Chain_project.git)
 - **Original Ready Tensor publication:** [Original publication URL](https://app.readytensor.ai/publications/blockchain-based-supply-chain-tracking-system-QuETAHw4czgP)
 
-### Publication 3 – [Original publication title]
+### Publication 3 – [Designing a Safe Multi-Agent Developer Assistant with Google ADK]
 
 - [Read original publication (PDF)](publications/publication-02/publication-02.pdf)
-- [GitHub project repository](https://github.com/username/project-repository-02)
-- **Original Ready Tensor publication:** [Original publication URL](Ready-Tensor-URL)
+- [GitHub project repository](https://github.com/micag2025/Toolkit_Google_ADK.git)
+- **Original Ready Tensor publication:** [Original publication URL](https://app.readytensor.ai/publications/designing-a-safe-multi-agent-developer-assistant-with-google-adk-ZOmQk5uBpON7)
 
 ### Publication 4 – [Original publication title]
 
