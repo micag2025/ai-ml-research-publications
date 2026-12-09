@@ -17,8 +17,8 @@ This section provides access to my AI and machine learning research publications
 
 ### Publication 1 – [Original publication title]
 
-- [Read original publication (PDF)](publications/publication-01/publication-01.pdf)
-- [GitHub project repository](https://github.com/username/project-repository-01)
+- [Read original publication (PDF)](publications/publication-01/AI_Powered_Customer_Support_Assistant_with_Anthropic_Claude.pdf)
+- [GitHub project repository](https://github.com/micag2025/AI_Customer_Support_Assistant_Anthropic.git)
 - **Original Ready Tensor publication:** [Original publication URL](https://app.readytensor.ai/publications/ai-powered-customer-support-assistant-with-anthropic-claude-DZ4iE6vqqgEi8t5dMka1B)
 
 ### Publication 2 – [Original publication title]
