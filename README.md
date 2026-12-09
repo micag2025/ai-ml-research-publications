@@ -57,7 +57,7 @@ This section provides access to my AI and machine learning research publications
 - [GitHub project repository](https://github.com/username/project-repository-02)
 - **Original Ready Tensor publication:** [Original publication URL](Ready-Tensor-URL)
 
-### Publication 8 – [Original publication title]
+### Publication 8 – [Agentic AI Developer Certification: RAG-based AI assistant for Exploring Ready Tensor Publications]
 
 - [Read original publication (PDF)](publications/publication-02/publication-02.pdf)
 - [GitHub project repository](https://github.com/username/project-repository-02)
