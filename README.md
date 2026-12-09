@@ -15,7 +15,7 @@ This section provides access to my AI and machine learning research publications
 
 > _Note_: Following the announced discontinuation of the Ready Tensor platform in December 2026, the original publications are being preserved on GitHub to maintain their accessibility and integrity. The original Ready Tensor URLs are retained as historical references to document the publication history of each work.
 
-### Publication 1 – [Original publication title]
+### Publication 1 – [AI-Powered Customer Support Assistant with Anthropic Claude]
 
 - [Read original publication (PDF)](publications/publication-01/AI_Powered_Customer_Support_Assistant_with_Anthropic_Claude.pdf)
 - [GitHub project repository](https://github.com/micag2025/AI_Customer_Support_Assistant_Anthropic.git)
