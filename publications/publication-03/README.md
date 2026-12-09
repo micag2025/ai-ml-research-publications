@@ -14,7 +14,7 @@
 
 ## Publication files
 
-- [Original publication (PDF)](publication-01.pdf)
+- [Original publication (PDF)](Designing_a_Safe_Multi_Agent_Developer_Assistant_with_Google_ADK.pdf)
 - [Original publication (Markdown)](publication-01.md)  DECIDE WHETHER THIS SHOULD BE ENCLOSED
 
 ---  
