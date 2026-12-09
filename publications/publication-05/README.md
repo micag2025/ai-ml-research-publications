@@ -4,24 +4,26 @@
 
 **Original publication platform:** Ready Tensor
 
-**Original publication URL:** [Original Ready Tensor URL]
+**Original publication URL:** [Original Ready Tensor URL](https://app.readytensor.ai/publications/llm-engineering-and-deployment-certification-peft-of-bart-for-dialogue-summarization-FRZ4ZyEHbobq)
 
-**Original publication date:** [Original date]
+**Original publication date:** Dec 11, 2025
 
-**Associated GitHub repository:** [GitHub repository URL]
+**Associated GitHub repository:** [GitHub repository URL](https://github.com/micag2025/llmed_certification_FineTuneFlow.git)  
+
+**Associated Dataset:** [Dataset associated](https://huggingface.co/datasets/knkarthick/highlightsum)
 
 ---  
 
 ## Publication files
 
-- [Original publication (PDF)](publication-01.pdf)
-- [Original publication (Markdown)](publication-01.md)
+- [Original publication (PDF)](LLM_Engineering_and_Deployment_Certification_PEFT_of_BART_for_Dialogue_Summarization.pdf)
+- [Original publication (Markdown)](publication-01.md)  DECIDE WHETHER IT SHOULD BE ENCLOSED 
 
 ---  
 
 ## Migration note
 
-Originally published on Ready Tensor (original publication URL: [Original Ready Tensor URL]).
+Originally published on Ready Tensor (original publication URL: [Original Ready Tensor URL](https://app.readytensor.ai/publications/llm-engineering-and-deployment-certification-peft-of-bart-for-dialogue-summarization-FRZ4ZyEHbobq)).
 
 Following the announced discontinuation of the Ready Tensor platform in December 2026, this publication is being preserved on GitHub to maintain its accessibility and integrity.
 
