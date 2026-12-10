@@ -524,7 +524,7 @@ This example illustrates:
 - Real-time inference behavior
 - Response generation quality
  
-![Screenshot_usage_interface (1).jpeg](Screenshot_usage_interface%20(1).jpeg)
+![Screenshot_usage_interface.jpeg](Screenshot_usage_interface.jpeg)
 
 ---  
 
