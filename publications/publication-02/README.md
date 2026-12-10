@@ -4,7 +4,7 @@
 
 **Original publication platform:** Ready Tensor
 
-**Original publication URL:** [Original Ready Tensor URL](https://app.readytensor.ai/publications/blockchain-based-supply-chain-tracking-system-QuETAHw4czgP)
+**Original publication URL:** [Ready Tensor – Original Publication](https://app.readytensor.ai/publications/blockchain-based-supply-chain-tracking-system-QuETAHw4czgP)
 
 **Original publication date:** Jul 01, 2026
 
@@ -21,7 +21,7 @@
   
 ## Migration note
 
-Originally published on Ready Tensor (original publication URL: [Original Ready Tensor URL](https://app.readytensor.ai/publications/blockchain-based-supply-chain-tracking-system-QuETAHw4czgP).
+Originally published on Ready Tensor (original publication URL: [Original Ready Tensor publication](https://app.readytensor.ai/publications/blockchain-based-supply-chain-tracking-system-QuETAHw4czgP).
 
 Following the announced discontinuation of the Ready Tensor platform in December 2026, this publication is being preserved on GitHub to maintain its accessibility and integrity.
 
