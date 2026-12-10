@@ -4,7 +4,7 @@
 
 **Original publication platform:** Ready Tensor
 
-**Original publication URL:** [Original Ready Tensor URL](https://app.readytensor.ai/publications/deploy-and-monitor-peft-bart-for-dialogue-summarization-jQ901ceuAeJT)
+**Original publication URL:** [Ready Tensor – Original Publication](https://app.readytensor.ai/publications/deploy-and-monitor-peft-bart-for-dialogue-summarization-jQ901ceuAeJT)
 
 **Original publication date:** Feb 19, 2026
 
@@ -21,7 +21,7 @@
 
 ## Migration note
 
-Originally published on Ready Tensor (original publication URL: [Original Ready Tensor URL](https://app.readytensor.ai/publications/deploy-and-monitor-peft-bart-for-dialogue-summarization-jQ901ceuAeJT)).
+Originally published on Ready Tensor (original publication URL: [Original Ready Tensor publication](https://app.readytensor.ai/publications/deploy-and-monitor-peft-bart-for-dialogue-summarization-jQ901ceuAeJT)).
 
 Following the announced discontinuation of the Ready Tensor platform in December 2026, this publication is being preserved on GitHub to maintain its accessibility and integrity.
 
