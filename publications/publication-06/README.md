@@ -2,20 +2,20 @@
 
 **Original publication platform:** Ready Tensor
 
-**Original publication URL:** [Original Ready Tensor URL]
+**Original publication URL:** [Original Ready Tensor URL](https://app.readytensor.ai/publications/agentic-ai-developer-certification-production-langgraph-orchestrated-research-assistant-Vr7NF6G51fjN)
 
-**Original publication date:** [Original date]
+**Original publication date:** Aug 10, 2025
 
-**Associated GitHub repository:** [GitHub repository URL]
+**Associated GitHub repository:** [GitHub repository URL](https://github.com/micag2025/Agentic_AI_Developer_Certification_Project3.git)
 
 ## Publication files
 
-- [Original publication (PDF)](publication-01.pdf)
+- [Original publication (PDF)](Agentic_AI_Developer_Certification_Production_LangGraph_Orchestrated_Research_Assistant.pdf)
 - [Original publication (Markdown)](publication-01.md)
 
 ## Migration note
 
-Originally published on Ready Tensor (original publication URL: [Original Ready Tensor URL]).
+Originally published on Ready Tensor (original publication URL: [Original Ready Tensor URL](https://app.readytensor.ai/publications/agentic-ai-developer-certification-production-langgraph-orchestrated-research-assistant-Vr7NF6G51fjN)).
 
 Following the announced discontinuation of the Ready Tensor platform in December 2026, this publication is being preserved on GitHub to maintain its accessibility and integrity.
 
