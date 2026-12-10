@@ -4,7 +4,7 @@
 
 **Original publication platform:** Ready Tensor
 
-**Original publication URL:** [Original Ready Tensor URL](https://app.readytensor.ai/publications/llm-engineering-and-deployment-certification-peft-of-bart-for-dialogue-summarization-FRZ4ZyEHbobq)
+**Original publication URL:** [Ready Tensor – Original Publication](https://app.readytensor.ai/publications/llm-engineering-and-deployment-certification-peft-of-bart-for-dialogue-summarization-FRZ4ZyEHbobq)
 
 **Original publication date:** Dec 11, 2025
 
@@ -23,7 +23,7 @@
 
 ## Migration note
 
-Originally published on Ready Tensor (original publication URL: [Original Ready Tensor URL](https://app.readytensor.ai/publications/llm-engineering-and-deployment-certification-peft-of-bart-for-dialogue-summarization-FRZ4ZyEHbobq)).
+Originally published on Ready Tensor (original publication URL: [Original Ready Tensor publication](https://app.readytensor.ai/publications/llm-engineering-and-deployment-certification-peft-of-bart-for-dialogue-summarization-FRZ4ZyEHbobq)).
 
 Following the announced discontinuation of the Ready Tensor platform in December 2026, this publication is being preserved on GitHub to maintain its accessibility and integrity.
 
