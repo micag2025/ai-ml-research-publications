@@ -1,13 +1,14 @@
 # AI-Powered Customer Support Assistant with Anthropic Claude  
 
+---  
 
 **Original publication platform:** Ready Tensor
 
-**Original publication URL:** [Original Ready Tensor URL](https://app.readytensor.ai/publications/ai-powered-customer-support-assistant-with-anthropic-claude-DZ4iE6vqqgEi8t5dMka1B)
+**Original publication URL:** [Ready Tensor – Original Publication](https://app.readytensor.ai/publications/ai-powered-customer-support-assistant-with-anthropic-claude-DZ4iE6vqqgEi8t5dMka1B)
 
 **Original publication date:** Nov 20, 2026
 
-**Associated GitHub repository:** [GitHub repository URL](https://github.com/micag2025/AI_Customer_Support_Assistant_Anthropic.git)
+**Associated GitHub repository:** [AI Customer Support Assistant – Anthropic](https://github.com/micag2025/AI_Customer_Support_Assistant_Anthropic.git)
 
 ---
 
@@ -20,7 +21,7 @@
 
 ## Migration note
 
-Originally published on Ready Tensor (original publication URL: [Original Ready Tensor URL](https://app.readytensor.ai/publications/ai-powered-customer-support-assistant-with-anthropic-claude-DZ4iE6vqqgEi8t5dMka1B)).
+Originally published on Ready Tensor (original publication URL: [Original Ready Tensor publication](https://app.readytensor.ai/publications/ai-powered-customer-support-assistant-with-anthropic-claude-DZ4iE6vqqgEi8t5dMka1B)).
 
 Following the announced discontinuation of the Ready Tensor platform in December 2026, this publication is being preserved on GitHub to maintain its accessibility and integrity.
 
