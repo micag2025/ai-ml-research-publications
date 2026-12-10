@@ -6,12 +6,16 @@
 
 **Original publication date:** Jul 14, 2025
 
-**Associated GitHub repository:** [GitHub repository URL](https://github.com/micag2025/Agentic_AI_Developer_Certification_Project2.git)
+**Associated GitHub repository:** [GitHub repository URL](https://github.com/micag2025/Agentic_AI_Developer_Certification_Project2.git)  
+
+---  
 
 ## Publication files
 
 - [Original publication (PDF)](Agentic_AI_Developer_Certification_LangGraph_Orchestrated_Research_Assistant_for_Ready_Tensor.pdf)
 - [Original publication (Markdown)](publication-01.md)  DECIDE WHETHER THIS SHOULD BE ENCLOSED
+
+---
 
 ## Migration note
 
