@@ -12,10 +12,14 @@
 
 ---
 
-## Publication files
+## Publication files  
 
-- [Original publication (PDF)](AI_Powered_Customer_Support_Assistant_with_Anthropic_Claude.pdf)
-- [Original publication (Markdown)](publication-01.md)  DECIDE WHETHER THIS COULD BE EXCLUDED
+The original publication is provided in PDF format as the primary reading version. The original Markdown file and its associated figures and screenshots are also preserved as supplementary materials to retain the original publication structure and content.  
+
+- **Primary reading format**: [Original publication (PDF)](AI_Powered_Customer_Support_Assistant_with_Anthropic_Claude.pdf)  
+- **Supplementary format**: [Original publication (Markdown)](AI_Powered_Customer_Support_Assistant_with_Anthropic_Claude.md)
+
+The Markdown file should be viewed together with its associated original figures and screenshots, which are preserved in this folder.   
 
 ---  
 
