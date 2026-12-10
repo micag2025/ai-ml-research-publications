@@ -17,7 +17,9 @@
 The original publication is provided in PDF format as the primary reading version. The original Markdown file and its associated figures and screenshots are also preserved as supplementary materials to retain the original publication structure and content.
 
 - **Primary reading format:** [Original publication (PDF)](Designing_a_Safe_Multi_Agent_Developer_Assistant_with_Google_ADK.pdf)
-- **Supplementary format:** [Original publication (Markdown)](Designing_a_Safe_Multi_Agent_Developer_Assistant_with_Google_ADK.md)  
+- **Supplementary format:** [Original publication (Markdown)](Designing_a_Safe_Multi_Agent_Developer_Assistant_with_Google_ADK.md)
+
+The Markdown file should be viewed together with its associated original figures and screenshots, which are preserved in this folder. 
 
 ---  
 
