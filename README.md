@@ -1,14 +1,4 @@
 
-# Welcome
-
-Hello! Welcome to my GitHub profile.
-
-As a Researcher, Data Analyst and Agentic AI Developer, I am currently collaborating with AI professionals across several digital platforms to design, manage, and deploy AI agent applications using Python. My work focuses on driving innovation while promoting responsible and ethical AI development.
-
-Here, you can find an overview of the open-source projects I have developed so far. I look forward to collaborating with AI professionals on real-world projects that leverage Python and AI technologies.
-
----  
-
 ## Research Publications
 
 This section provides access to my AI and machine learning research publications, originally published on Ready Tensor. The publications are preserved here in their original PDF format, together with links to their associated GitHub project repositories.
