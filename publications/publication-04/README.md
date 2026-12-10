@@ -12,10 +12,14 @@
 
 ---  
 
-## Publication files
+## Publication files  
 
-- [Original publication (PDF)](Deploy_and_Monitor_PEFT_BART_for_Dialogue_Summarization.pdf)
-- [Original publication (Markdown)](publication-01.md)  DECIDE WHETHER THIS SHOULD BE ENCLOSED
+The original publication is provided in PDF format as the primary reading version. The original Markdown file and its associated figures and screenshots are also preserved as supplementary materials to retain the original publication structure and content.  
+
+- **Primary reading format:** [Original publication (PDF)](Deploy_and_Monitor_PEFT_BART_for_Dialogue_Summarization.pdf)  
+- **Supplementary format:** [Original publication (Markdown)](Deploy_and_Monitor_PEFT_BART_for_Dialogue_Summarization.md)
+
+The Markdown file should be viewed together with its associated original figures and screenshots, which are preserved in this folder.    
 
 ---  
 
