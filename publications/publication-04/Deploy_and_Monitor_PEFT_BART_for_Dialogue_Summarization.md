@@ -534,11 +534,11 @@ Below are two example of  screenshots (the latency plot and the error plot, resp
 
 - The below **latency plot** shows response times across multiple test steps. Latency remains stable **between 2.8–4.0 seconds**, with one noticeable spike likely caused by cold starts or temporary resource contention. 
 
-![Latency Plot (1).png](Latency%20Plot%20(1).png)  
+![Latency_Plot.png](Latency_Plot.png)  
 
-  - The below **error plot** shows a constant value of zero across all test steps, indicating that no inference errors occurred. This confirms the stability and reliability of the deployed endpoint during evaluation.    
+  - The below **error plot** shows a constant value of zero across all test steps, indicating that no inference errors occurred. This confirms the stability and reliability of the deployed endpoint during evaluation.      
 
-![Error Plot (1).png](Error%20Plot%20(1).png)  
+![Error_Plot.png](Error_Plot.png)   
 
 
 >_Note_: To focus on user-facing performance and reliability, only latency and error rate plots are shown. These  metrics directly reflect response time and system correctness, while other metrics are used for internal monitoring and remained within acceptable thresholds during evaluation.  
