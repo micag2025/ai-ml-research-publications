@@ -48,14 +48,14 @@ This section provides access to my AI and machine learning research publications
 ### Publication 6 – [Agentic AI Developer Certification: Production LangGraph-Orchestrated Research Assistant] START FROM HERE
 
 - [Read original publication (PDF)](publications/publication-02/publication-02.pdf)
-- [GitHub project repository](https://github.com/username/project-repository-02)
-- **Original Ready Tensor publication:** [Original publication URL](Ready-Tensor-URL)
+- [GitHub project repository](https://github.com/micag2025/Agentic_AI_Developer_Certification_Project3.git)
+- **Original Ready Tensor publication:** [Original publication URL](https://app.readytensor.ai/publications/agentic-ai-developer-certification-production-langgraph-orchestrated-research-assistant-Vr7NF6G51fjN)
 
 ### Publication 7 – [Agentic AI Developer Certification: LangGraph-Orchestrated Research Assistant for Ready Tensor]
 
 - [Read original publication (PDF)](publications/publication-02/publication-02.pdf)
 - [GitHub project repository](https://github.com/username/project-repository-02)
-- **Original Ready Tensor publication:** [Original publication URL](Ready-Tensor-URL)
+- **Original Ready Tensor publication:** [Original publication URL](https://app.readytensor.ai/publications/agentic-ai-developer-certification-production-langgraph-orchestrated-research-assistant-Vr7NF6G51fjN)
 
 ### Publication 8 – [Agentic AI Developer Certification: RAG-based AI assistant for Exploring Ready Tensor Publications]
 
