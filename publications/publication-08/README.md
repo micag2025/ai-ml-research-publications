@@ -1,5 +1,3 @@
-# Agentic AI Developer Certification: RAG-based AI assistant for Exploring Ready Tensor Publications  
-
 # Agentic AI Developer Certification: RAG-based AI assistant for Exploring Ready Tensor Publications
 
 **Original publication platform:** Ready Tensor
@@ -12,7 +10,7 @@
 
 ## Publication files
 
-- [Original publication (PDF)]()
+- [Original publication (PDF)](Agentic_AI_Developer_Certification_RAG_based_AI_assistant_for_Exploring_Ready_Tensor_Publications.pdf)
 - [Original publication (Markdown)](publication-01.md)  DECIDE WHETHER THIS SHOULD BE ENCLOSED
 
 ## Migration note
