@@ -6,12 +6,18 @@
 
 **Original publication date:** Jun 13, 2025
 
-**Associated GitHub repository:** [GitHub repository URL](https://github.com/Joshua-Abok/rag_apk.git)
+**Associated GitHub repository:** [GitHub repository URL](https://github.com/Joshua-Abok/rag_apk.git)  
+
+**Associated Dataset:** [Dataset associated](https://drive.google.com/drive/folders/1HAqLXL2W-sh8hqoBb1iSauJ_0wZVRxB9)  
+
+---
 
 ## Publication files
 
 - [Original publication (PDF)](Agentic_AI_Developer_Certification_RAG_based_AI_assistant_for_Exploring_Ready_Tensor_Publications.pdf)
 - [Original publication (Markdown)](publication-01.md)  DECIDE WHETHER THIS SHOULD BE ENCLOSED
+
+---
 
 ## Migration note
 
