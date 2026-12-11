@@ -166,7 +166,7 @@ Agentic_AI_Developer_Certification_Project2/
 
 The following code snippet shows how graph is constructed:  
 
-![StateGraph.jpg](StateGraph.jpg)  
+![StateGraph.jpeg](StateGraph.jpeg)  
 
 ### Prerequisites
 Before running the application, make sure your environment is properly configured with the following:
