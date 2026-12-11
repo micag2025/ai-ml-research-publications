@@ -15,7 +15,7 @@
 ## Publication files
 
 - [Original publication (PDF)](Agentic_AI_Developer_Certification_RAG_based_AI_assistant_for_Exploring_Ready_Tensor_Publications.pdf)
-- [Original publication (Markdown)](publication-01.md)  DECIDE WHETHER THIS SHOULD BE ENCLOSED
+- [Original publication (Markdown)](Agentic_AI_Developer_Certification_RAG_based_AI_assistant_for_Exploring_Ready_Tensor_Publications.md)  
 
 ---
 
