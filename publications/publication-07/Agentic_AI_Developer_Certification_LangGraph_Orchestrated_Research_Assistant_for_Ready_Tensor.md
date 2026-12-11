@@ -74,7 +74,7 @@ The flowchart below illustrates the system's LangGraph-driven orchestration logi
 * A fact-checking node validates the results against the source documents.
 * The workflow terminates with a structured response ready for user presentation.
 
-![publication_flowchart.png](publication_flowchart.png)  
+![publication_flowchart.jpeg](publication_flowchart.jpeg)  
 
 ---  
 
