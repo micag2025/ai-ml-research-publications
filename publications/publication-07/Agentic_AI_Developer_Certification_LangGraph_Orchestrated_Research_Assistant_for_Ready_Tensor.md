@@ -1,3 +1,8 @@
+
+![Screenshot_11-12-2026_10257_app.readytensor.ai.jpeg](Screenshot_11-12-2026_10257_app.readytensor.ai.jpeg)
+
+---  
+
 ## TL;DR
 
 The **LangGraph‑Orchestrated Research Assistant** is a Streamlit‑based web application designed for side‑by‑side comparison of scientific publications drawn from the Ready Tensor dataset. Leveraging LangChain, LangGraph agents, and the OpenAI API, the system automates:
