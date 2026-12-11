@@ -27,7 +27,79 @@ This repository provides access to my AI and Machine Learning research publicati
 
 ---
 
-Each publication folder contains the preserved original publication files, relevant publication information, original Ready Tensor references and a link to the associated GitHub project repository.
+Each publication folder contains the preserved original publication files, relevant publication information, original Ready Tensor references and a link to the associated GitHub project repository.  
+
+---  
+
+## Repository Structure   
+  
+```text
+ai-ml-research-publications/
+│
+├── README.md
+├── LICENSE
+│
+└── publications/
+    ├── publication-01/
+    │   ├── README.md
+    │   ├── AI_Powered_Customer_Support_Assistant_with_Anthropic_Claude.pdf
+    │   ├── publication-01.md
+    │   └── original figures and screenshots
+    │
+    ├── publication-02/
+    │   ├── README.md
+    │   ├── original-publication.pdf
+    │   ├── publication-02.md
+    │   └── original figures and screenshots
+    │
+    ├── publication-03/
+    │   ├── README.md
+    │   ├── original-publication.pdf
+    │   ├── publication-03.md
+    │   └── original figures and screenshots
+    │
+    ├── publication-04/
+    │   ├── README.md
+    │   ├── original-publication.pdf
+    │   ├── publication-04.md
+    │   └── original figures and screenshots
+    │
+    ├── publication-05/
+    │   ├── README.md
+    │   ├── original-publication.pdf
+    │   ├── publication-05.md
+    │   └── original figures and screenshots
+    │
+    ├── publication-06/
+    │   ├── README.md
+    │   ├── original-publication.pdf
+    │   ├── publication-06.md
+    │   └── original figures and screenshots
+    │
+    ├── publication-07/
+    │   ├── README.md
+    │   ├── original-publication.pdf
+    │   ├── publication-07.md
+    │   └── original figures and screenshots
+    │
+    └── publication-08/
+        ├── README.md
+        ├── original-publication.pdf
+        ├── publication-08.md
+        └── original figures and screenshots
+```
+Each publication folder contains its own README with publication details, the original Ready Tensor reference, a link to the associated GitHub project repository, and links to the preserved publication files.
+
+## Contributions
+
+Community feedback, suggestions and contributions are welcome. If you identify an issue, a broken link, or an opportunity to improve the organization or accessibility of this repository, feel free to open an issue or submit a [pull request].
+
+Suggestions and additional relevant resources that support the publications are also welcome, provided the integrity of the original published materials is maintained.
+
+## License
+
+This repository is licensed under the [MIT License].
+
 
 ---
 
