@@ -13,7 +13,7 @@
 ## Publication files
 
 - [Original publication (PDF)](Agentic_AI_Developer_Certification_LangGraph_Orchestrated_Research_Assistant_for_Ready_Tensor.pdf)
-- [Original publication (Markdown)](publication-01.md)  DECIDE WHETHER THIS SHOULD BE ENCLOSED
+- [Original publication (Markdown)](Agentic_AI_Developer_Certification_LangGraph_Orchestrated_Research_Assistant_for_Ready_Tensor.md)  
 
 ---
 
