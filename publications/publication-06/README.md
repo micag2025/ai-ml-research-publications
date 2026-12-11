@@ -11,7 +11,7 @@
 ## Publication files
 
 - [Original publication (PDF)](Agentic_AI_Developer_Certification_Production_LangGraph_Orchestrated_Research_Assistant.pdf)
-- [Original publication (Markdown)](publication-01.md)
+- [Original publication (Markdown)](Agentic_AI_Developer_Certification_Production_LangGraph_Orchestrated_Research_Assistant.md)
 
 ## Migration note
 
