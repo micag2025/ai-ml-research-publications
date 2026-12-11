@@ -1,7 +1,13 @@
 
 # AI & Machine Learning Research Publications  
 
-![Screenshot_10-12-2026_17553_app.readytensor.ai.jpeg](Screenshot_10-12-2026_17553_app.readytensor.ai.jpeg)
+![Screenshot_10-12-2026_17553_app.readytensor.ai.jpeg](Screenshot_10-12-2026_17553_app.readytensor.ai.jpeg)  
+
+---  
+
+![Screenshot_11-12-2026_9305_app.readytensor.ai.jpeg](Screenshot_11-12-2026_9305_app.readytensor.ai.jpeg)  
+
+---  
 
 This repository provides access to my AI and Machine Learning research publications, originally published on Ready Tensor. Each publication is preserved in its original PDF format, together with its associated Markdown version, publication information, historical references and links to the corresponding GitHub project repository.    
 
