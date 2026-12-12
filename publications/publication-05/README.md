@@ -17,7 +17,7 @@
 ## Publication files
 
 - [Original publication (PDF)](LLM_Engineering_and_Deployment_Certification_PEFT_of_BART_for_Dialogue_Summarization.pdf)  
-- [Original publication (Markdown)](publication-01.md)  DECIDE WHETHER IT SHOULD BE ENCLOSED 
+- [Original publication (Markdown)](LLM_Engineering_and_Deployment_Certification_PEFT_of_BART_for_Dialogue_Summarization.md)  
 
 ---  
 
