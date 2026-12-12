@@ -112,7 +112,20 @@ This repository is licensed under the [MIT License](https://github.com/micag2025
 
 ---
 
+## Acknowledgements
 
+I would like to express my sincere gratitude to the **Ready Tensor developer community** for creating a vibrant ecosystem where AI professionals can share projects, knowledge, insights and innovations.
 
+Being part of this community has contributed to my professional development in Artificial Intelligence and provided valuable opportunities to learn, collaborate with fellow AI developers, and explore practical applications of emerging AI technologies.
 
+Besides, I am grateful for the opportunity to enroll and complete the following certification programs:
+
+- **Agentic AI Developer Certification**
+- **LLM Engineering and Deployment Certification**
+
+These programs have strengthened my knowledge and practical skills in AI development and provided opportunities to collaborate with other AI developers and engage with the wider Ready Tensor community.
+
+I sincerely appreciate the contributions of the Ready Tensor team and community members who made this learning and collaboration experience possible.
+
+---  
 
