@@ -1,4 +1,4 @@
-![finetunung2.png](finetunung2.png)
+![finetunung2.jpeg](finetunung2.jpeg)
 
 # Objective
 
