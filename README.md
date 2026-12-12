@@ -70,8 +70,8 @@ ai-ml-research-publications/
     │
     ├── publication-05/
     │   ├── README.md
-    │   ├── LLM_Engineering_and_Deployment_Certification_ PEFT_of_BART_for_Dialogue_Summarization.pdf
-    │   ├── LLM_Engineering_and_Deployment_Certification_ PEFT_of_BART_for_Dialogue_Summarization.md
+    │   ├── LLM_Engineering_and_Deployment_Certification_PEFT_of_BART_for_Dialogue_Summarization.pdf
+    │   ├── LLM_Engineering_and_Deployment_Certification_PEFT_of_BART_for_Dialogue_Summarization.md
     │   └── original figures and screenshots
     │
     ├── publication-06/
