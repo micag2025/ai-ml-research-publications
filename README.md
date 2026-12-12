@@ -9,7 +9,7 @@
 
 ---  
 
-This repository provides access to my AI and Machine Learning research publications, originally published on Ready Tensor. Each publication is preserved in its original PDF format, together with its associated Markdown version, publication information, historical references and links to the corresponding GitHub project repository.    
+This repository provides access to my AI and Machine Learning research publications, **originally published on Ready Tensor platform**. Each publication is preserved in its original PDF format, together with its associated Markdown version, publication information, historical references and links to the corresponding GitHub project repository.    
 
 > **Note on publication preservation:** Following the announced discontinuation of the Ready Tensor platform in December 2026, these publications are being preserved on GitHub to maintain their accessibility and integrity. The original Ready Tensor publication URLs are retained as historical references to document the publication history and provenance of each work. Original publication files have been preserved in their submitted formats.
 
