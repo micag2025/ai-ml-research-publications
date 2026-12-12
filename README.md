@@ -17,6 +17,13 @@ This repository provides access to my AI and Machine Learning research publicati
 
 ## Research Publications
 
+This collection brings together my research and practical projects in Artificial Intelligence and Machine Learning. Some publications are independently developed, reflecting my individual research interests and technical work, while others were produced through collaboration with fellow developers as part of the following Ready Tensor certification programs:
+
+- **Agentic AI Developer Certification**
+- **LLM Engineering and Deployment Certification**
+
+Together, these publications reflect my ongoing learning, research, technical contributions and collaboration in areas such as AI agents, Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), and responsible AI development.
+
 ### 1. [AI-Powered Customer Support Assistant with Anthropic Claude](publications/publication-01/)
 
 ### 2. [Blockchain-Based Supply Chain Tracking System](publications/publication-02/)
