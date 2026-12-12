@@ -358,7 +358,8 @@ To sum up,  the LoRA training is behaving correctly and the merged model should 
 
 
 ## Model Publishing Hugging Face Hub
-The finetuned model is deployed on hugging face. You can access it [here](https://huggingface.co/dlaima/bart-highlightsum-merged)
+The finetuned model is deployed on hugging face. You can access it [here](https://huggingface.co/dlaima/bart-highlightsum-merged)  
+
 ![deployment.jpeg](deployment.jpeg)
 
 
