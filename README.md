@@ -73,8 +73,16 @@ open-source, tool-grounded-ai, web-ui
 
 ### LLM Engineering and Deployment Certification  
 
-6. [Agentic AI Developer Certification: Production LangGraph-Orchestrated Research Assistant](publications/publication-06/)  
-7. [Agentic AI Developer Certification: LangGraph-Orchestrated Research Assistant for Ready Tensor](publications/publication-07/)    
+6. [Agentic AI Developer Certification: Production LangGraph-Orchestrated Research Assistant](publications/publication-06/)
+     - **Tags:** AAIDC2025, Agentic AI, AI Agents, Deployment, Guardrails, LangChain, LangGraph, Multi-Agent Systems, Production Systems, Security, Streamlit, Testing, UI   
+   - **Format:** PDF, Markdown         
+   - **GitHub:** [Agentic_AI_Developer_Certification_Project3.git](https://github.com/micag2025/Agentic_AI_Developer_Certification_Project3.git)  
+
+     
+7. [Agentic AI Developer Certification: LangGraph-Orchestrated Research Assistant for Ready Tensor](publications/publication-07/)
+   
+
+   
 8. [Agentic AI Developer Certification: RAG-based AI Assistant for Exploring Ready Tensor Publications](publications/publication-08/)    
 
 ---
