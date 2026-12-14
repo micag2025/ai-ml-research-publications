@@ -52,7 +52,7 @@ Sepolia, Smart Contract, Solidity, Supply Chain Management, Web3
    - **GitHub:** [Supply_Chain_project.git](https://github.com/micag2025/Supply_Chain_project.git)
          
 3. [Designing a Safe Multi-Agent Developer Assistant with Google ADK](publications/publication-03/)  
-   - **Tags:** agent-development-kit, agent-orchestration, agent-routing, code-assistant, developer-intelligence, gemini-models, github, google-adk, huggingface, llm-agents, mcp, multi-agent-systems, 
+    - **Tags:** agent-development-kit, agent-orchestration, agent-routing, code-assistant, developer-intelligence, gemini-models, github, google-adk, huggingface, llm-agents, mcp, multi-agent-systems, 
 open-source, tool-grounded-ai, web-ui  
    - **Format:** PDF, Markdown         
    - **GitHub:** [Toolkit_Google_ADK.git](https://github.com/micag2025/Toolkit_Google_ADK.git)      
@@ -66,7 +66,7 @@ open-source, tool-grounded-ai, web-ui
    - **GitHub:** [llmed_certification_model_deployment.git](https://github.com/ChibuTheDev/llmed_certification_model_deployment.git)    
      
 5. [LLM Engineering and Deployment Certification: PEFT of BART for Dialogue Summarization](publications/publication-05/)
-    - **Tags:** BART, BLEU, Dialogue Summarization, HighlightSum Dataset, Hugging Face Transformers, llm, LLM Deployment, llm fine tuning, LoRA, Model Benchmarking, Natural Language Processing, NLP Evaluation Metrics, Parameter Efficient Fine Tuning, QLoRA, ROUGE, Transformer Models, Weights and Biases (W&B)  
+   - **Tags:** BART, BLEU, Dialogue Summarization, HighlightSum Dataset, Hugging Face Transformers, llm, LLM Deployment, llm fine tuning, LoRA, Model Benchmarking, Natural Language Processing, NLP Evaluation Metrics, Parameter Efficient Fine Tuning, QLoRA, ROUGE, Transformer Models, Weights and Biases (W&B)  
    - **Format:** PDF, Markdown         
    - **GitHub:** [llmed_certification_FineTuneFlow.git](https://github.com/micag2025/llmed_certification_FineTuneFlow.git)
    
@@ -80,13 +80,16 @@ open-source, tool-grounded-ai, web-ui
 
      
 7. [Agentic AI Developer Certification: LangGraph-Orchestrated Research Assistant for Ready Tensor](publications/publication-07/)
-      - **Tags:** AAIDC2025, AAIDC‑M2, Agentic AI, Agentic Systems, AI Agents, AI Orchestration, Certification Program, Graph Workflows, LangChain, LangGraph Agents, Tool-Argumented Agents, Tools    
+   - **Tags:** AAIDC2025, AAIDC‑M2, Agentic AI, Agentic Systems, AI Agents, AI Orchestration, Certification Program, Graph Workflows, LangChain, LangGraph Agents, Tool-Argumented Agents, Tools    
    - **Format:** PDF, Markdown         
    - **GitHub:** [Agentic_AI_Developer_Certification_Project2.git](https://github.com/micag2025/Agentic_AI_Developer_Certification_Project2.git)  
    
   
-9. [Agentic AI Developer Certification: RAG-based AI Assistant for Exploring Ready Tensor Publications](publications/publication-08/)    
-
+8. [Agentic AI Developer Certification: RAG-based AI Assistant for Exploring Ready Tensor Publications](publications/publication-08/)    
+      - **Tags:** AAIDC2025, Agentic AI, Certification Program, Chain-of-Thought, Document Assistant, LangChain, Question-Answering (QA), RAG, ReAct, Vector Databases
+   - **Format:** PDF, Markdown                
+   - **GitHub:** [Agentic_AI_Developer_Certification_Project2.git](https://github.com/micag2025/Agentic_AI_Developer_Certification_Project2.git)
+     
 ---
 
 ## Repository Structure  
