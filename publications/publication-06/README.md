@@ -1,4 +1,6 @@
-# Agentic AI Developer Certification: Production LangGraph-Orchestrated Research Assistant  
+# Agentic AI Developer Certification: Production LangGraph-Orchestrated Research Assistant   
+
+**Tags:** AAIDC2025, Agentic AI, AI Agents, Deployment, Guardrails, LangChain, LangGraph, Multi-Agent Systems, Production Systems, Security, Streamlit, Testing, UI   
 
 **Original publication platform:** Ready Tensor
 
