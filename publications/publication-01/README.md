@@ -4,6 +4,8 @@
 A conversational AI customer-support prototype built with Anthropic Claude,
 Streamlit, and application-defined Python tools.  
 
+**Tags:** AI Agents, Anthropic Claude, API Integration, Conversational AI, Customer Support      Automation, Generative AI, Python, Streamlit, Tool Calling     
+
 The following table provides the publication details, the original Ready Tensor
 reference, and the associated source repository. For the preserved files and
 screenshots, continue to [Reading the Publication](#reading-the-publication).
