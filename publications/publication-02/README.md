@@ -2,6 +2,11 @@
 
 ---  
 
+**Tags:** Blockchain, Decentralized Application (DApp), Ethereum, ethers.js, MetaMask, React,  
+Sepolia, Smart Contract, Solidity, Supply Chain Management, Web3 
+
+
+
 **Original publication platform:** Ready Tensor
 
 **Original publication URL:** [Ready Tensor – Original Publication](https://app.readytensor.ai/publications/blockchain-based-supply-chain-tracking-system-QuETAHw4czgP)
