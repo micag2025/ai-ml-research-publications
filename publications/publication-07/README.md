@@ -1,4 +1,6 @@
-# Agentic AI Developer Certification: LangGraph-Orchestrated Research Assistant for Ready Tensor
+# Agentic AI Developer Certification: LangGraph-Orchestrated Research Assistant for Ready Tensor  
+
+**Tags:** AAIDC2025, AAIDC‑M2, Agentic AI, Agentic Systems, AI Agents, AI Orchestration, Certification Program, Graph Workflows, LangChain, LangGraph Agents, Tool-Argumented Agents, Tools
 
 **Original publication platform:** Ready Tensor
 
