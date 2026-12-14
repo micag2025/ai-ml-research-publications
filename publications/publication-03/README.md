@@ -1,6 +1,10 @@
 # Designing a Safe Multi-Agent Developer Assistant with Google ADK  
 
----  
+---    
+
+**Tags:** agent-development-kit, agent-orchestration, agent-routing, code-assistant, developer-intelligence, gemini-models, github, google-adk, huggingface, llm-agents, mcp, multi-agent-systems, 
+open-source, tool-grounded-ai, web-ui  
+
 
 **Original publication platform:** Ready Tensor
 
