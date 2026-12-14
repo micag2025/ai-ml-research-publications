@@ -37,17 +37,39 @@ This collection brings together my research and practical projects in Artificial
 - **Agentic AI Developer Certification**
 - **LLM Engineering and Deployment Certification**
 
+
 ### Independent Research
 
-1. [AI-Powered Customer Support Assistant with Anthropic Claude](publications/publication-01/)    
-2. [Blockchain-Based Supply Chain Tracking System](publications/publication-02/)    
-3. [Designing a Safe Multi-Agent Developer Assistant with Google ADK](publications/publication-03/)    
+1. [AI-Powered Customer Support Assistant with Anthropic Claude](publications/publication-01/)  
+   - **Tags:** AI Agents, Anthropic Claude, API Integration, Conversational AI, Customer Support      Automation, Generative AI, Python, Streamlit, Tool Calling      
+   - **Format:** PDF, Markdown       
+   - **GitHub:** [AI_Customer_Support_Assistant_Anthropic](https://github.com/micag2025/AI_Customer_Support_Assistant_Anthropic.git)
+      
+2. [Blockchain-Based Supply Chain Tracking System](publications/publication-02/)
+    - **Tags:** Blockchain, Decentralized Application (DApp), Ethereum, ethers.js, MetaMask, React,  
+Sepolia, Smart Contract, Solidity, Supply Chain Management, Web3       
+   - **Format:** PDF, Markdown       
+   - **GitHub:** [Supply_Chain_project](https://github.com/micag2025/Supply_Chain_project.git)
+         
+3. [Designing a Safe Multi-Agent Developer Assistant with Google ADK](publications/publication-03/)  
+   - **Tags:** agent-development-kit, agent-orchestration, agent-routing, code-assistant, developer-intelligence, gemini-models, github, google-adk, huggingface, llm-agents, mcp, multi-agent-systems, 
+open-source, tool-grounded-ai, web-ui  
+   - **Format:** PDF, Markdown         
+   - **GitHub:** [Toolkit_Google_ADK.git](https://github.com/micag2025/Toolkit_Google_ADK.git)      
 
 
 ### Agentic AI Developer Certification  
 
-4. [Deploy and Monitor PEFT-BART for Dialogue Summarization](publications/publication-04/)  
-5. [LLM Engineering and Deployment Certification: PEFT of BART for Dialogue Summarization](publications/publication-05/)  
+4. [Deploy and Monitor PEFT-BART for Dialogue Summarization](publications/publication-04/)
+      - **Tags:** BART-large, Cost Optimization, Dialogue Summarization, GPU Inference, HighlightSum Dataset, Hugging Face, Inference Latency, Inference Metrics, Inference Performance, LLM Deployment, LLM Inference, Monitoring, Observability, PEFT, Production LLM Systems, Serverless Inference, W&B 
+   - **Format:** PDF, Markdown         
+   - **GitHub:** [llmed_certification_model_deployment.git](https://github.com/ChibuTheDev/llmed_certification_model_deployment.git)    
+     
+5. [LLM Engineering and Deployment Certification: PEFT of BART for Dialogue Summarization](publications/publication-05/)
+    - **Tags:** BART, BLEU, Dialogue Summarization, HighlightSum Dataset, Hugging Face Transformers, llm, LLM Deployment, llm fine tuning, LoRA, Model Benchmarking, Natural Language Processing, NLP Evaluation Metrics, Parameter Efficient Fine Tuning, QLoRA, ROUGE, Transformer Models, Weights and Biases (W&B)  
+   - **Format:** PDF, Markdown         
+   - **GitHub:** [llmed_certification_FineTuneFlow.git](https://github.com/micag2025/llmed_certification_FineTuneFlow.git)
+   
 
 ### LLM Engineering and Deployment Certification  
 
