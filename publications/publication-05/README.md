@@ -28,6 +28,10 @@ when you need to inspect or reuse the original material.
 - [Markdown source](LLM_Engineering_and_Deployment_Certification_PEFT_of_BART_for_Dialogue_Summarization.md)  
 - [Application workflow diagram](AI_Powered_Customer_Support_Flow1.png)  TO BE CHANGED OR DELETED
 
+The Markdown source includes references to the preserved screenshots:  
+
+- LIST TO BE ENCLOSED  
+
 ---  
 
 ## Preservation and Integrity  
