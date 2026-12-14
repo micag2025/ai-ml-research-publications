@@ -4,31 +4,34 @@
 
 **Tags:** BART, BLEU, Dialogue Summarization, HighlightSum Dataset, Hugging Face Transformers, llm, LLM Deployment, llm fine tuning, LoRA, Model Benchmarking, Natural Language Processing, NLP Evaluation Metrics, Parameter Efficient Fine Tuning, QLoRA, ROUGE, Transformer Models, Weights and Biases (W&B)   
 
-**Original publication platform:** Ready Tensor
+The following table provides the publication details, the original Ready Tensor
+reference, and the associated source repository. For the preserved files and
+screenshots, continue to [Reading the Publication](#reading-the-publication).
 
-**Original publication URL:** [Ready Tensor – Original Publication](https://app.readytensor.ai/publications/llm-engineering-and-deployment-certification-peft-of-bart-for-dialogue-summarization-FRZ4ZyEHbobq)
-
-**Original publication date:** Dec 11, 2025
-
-**Associated GitHub repository:** [GitHub repository URL](https://github.com/micag2025/llmed_certification_FineTuneFlow.git)  
-
-**Associated Dataset:** [Dataset associated](https://huggingface.co/datasets/knkarthick/highlightsum)
-
----  
-
-## Publication files
-
-- [Original publication (PDF)](LLM_Engineering_and_Deployment_Certification_PEFT_of_BART_for_Dialogue_Summarization.pdf)  
-- [Original publication (Markdown)](LLM_Engineering_and_Deployment_Certification_PEFT_of_BART_for_Dialogue_Summarization.md)  
+| | |
+|---|---|
+| **Published** | December 11, 2025 |
+| **Original platform** | Ready Tensor |  
+| **Original publication (URL)** | [Ready Tensor publication](https://app.readytensor.ai/publications/llm-engineering-and-deployment-certification-peft-of-bart-for-dialogue-summarization-FRZ4ZyEHbobq) |  
+| **Source project/Associated GitHub repository** | [llmed_certification_FineTuneFlow.git](https://github.com/micag2025/llmed_certification_FineTuneFlow.git)   |
+| **Associated Dataset** | [knkarthick/highlightsum](https://huggingface.co/datasets/knkarthick/highlightsum)   |  
 
 ---  
 
-## Migration note
+## Reading the Publication  
 
-Originally published on Ready Tensor (original publication URL: [Original Ready Tensor publication](https://app.readytensor.ai/publications/llm-engineering-and-deployment-certification-peft-of-bart-for-dialogue-summarization-FRZ4ZyEHbobq)).
+Start with the **PDF** for the original publication in a complete, portable format.
+Use the **Markdown source** with the included workflow diagram and screenshots
+when you need to inspect or reuse the original material.  
 
-Following the announced discontinuation of the Ready Tensor platform in December 2026, this publication is being preserved on GitHub to maintain its accessibility and integrity.
+- [PDF — recommended](LLM_Engineering_and_Deployment_Certification_PEFT_of_BART_for_Dialogue_Summarization.pdf)  
+- [Markdown source](LLM_Engineering_and_Deployment_Certification_PEFT_of_BART_for_Dialogue_Summarization.md)  
+- [Application workflow diagram](AI_Powered_Customer_Support_Flow1.png)  TO BE CHANGED OR DELETED
 
-The original publication has been retained in its submitted PDF and Markdown formats. Its original references and URLs have also been preserved, including hyperlinks to resources that may no longer be accessible following the platform's discontinuation.
+---  
 
-The preserved files are provided for historical reference and continued accessibility. The original publication content has not been modified.
+## Preservation and Integrity  
+
+> **Archived publication:** Originally published on Ready Tensor, this record is preserved unchanged after the platform’s announced December 2026 discontinuation. Its original URLs and references are retained for historical context.
+
+---  
