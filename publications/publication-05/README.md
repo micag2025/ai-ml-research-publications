@@ -1,6 +1,8 @@
 # LLM Engineering and Deployment Certification: PEFT of BART for Dialogue Summarization  
 
----
+---  
+
+**Tags:** BART, BLEU, Dialogue Summarization, HighlightSum Dataset, Hugging Face Transformers, llm, LLM Deployment, llm fine tuning, LoRA, Model Benchmarking, Natural Language Processing, NLP Evaluation Metrics, Parameter Efficient Fine Tuning, QLoRA, ROUGE, Transformer Models, Weights and Biases (W&B)   
 
 **Original publication platform:** Ready Tensor
 
