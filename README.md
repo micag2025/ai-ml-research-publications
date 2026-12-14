@@ -21,9 +21,11 @@ This repository preserves my AI and Machine Learning research publications, orig
 
 ## Ready Tensor Publication Overview
 
-The following image shows an overview of the publications before the Ready Tensor platform was discontinued:
+The following image shows an overview of the publications before the Ready Tensor platform was discontinued:  
 
-![Overview of the author's publications on the Ready Tensor platform](Screenshot_11-12-2026_9305_app.readytensor.ai.jpeg)
+<p align="center">
+  <img src="Screenshot_11-12-2026_9305_app.readytensor.ai.jpeg" alt="Overview of the author's publications on the Ready Tensor platform">
+</p>    
 
 > **Publication preservation:** The Ready Tensor platform announced its discontinuation in December 2026. These publications are preserved here to maintain their accessibility and provenance. Original publication URLs are retained as historical references.
 
