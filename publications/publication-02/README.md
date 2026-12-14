@@ -5,35 +5,37 @@
 **Tags:** Blockchain, Decentralized Application (DApp), Ethereum, ethers.js, MetaMask, React,  
 Sepolia, Smart Contract, Solidity, Supply Chain Management, Web3 
 
+The following table provides the publication details, the original Ready Tensor
+reference, and the associated source repository. For the preserved files and
+screenshots, continue to [Reading the Publication](#reading-the-publication).
 
+| | |
+|---|---|
+| **Published** |  July 01, 2026 |
+| **Original platform** | Ready Tensor |  
+| **Original publication (URL)** | [Ready Tensor publication](https://app.readytensor.ai/publications/blockchain-based-supply-chain-tracking-system-QuETAHw4czgP) |  
+| **Source project/Associated GitHub repository** | [Supply_Chain_project.git](https://github.com/micag2025/Supply_Chain_project.git) |
 
-**Original publication platform:** Ready Tensor
+---   
 
-**Original publication URL:** [Ready Tensor – Original Publication](https://app.readytensor.ai/publications/blockchain-based-supply-chain-tracking-system-QuETAHw4czgP)
+## Reading the Publication  
 
-**Original publication date:** Jul 01, 2026
+Start with the **PDF** for the original publication in a complete, portable format.
+Use the **Markdown source** with the included workflow diagram and screenshots
+when you need to inspect or reuse the original material.  
 
-**Associated GitHub repository:** [GitHub repository URL](https://github.com/micag2025/Supply_Chain_project.git)
+- [PDF — recommended](Blockchain_Based_Supply_Chain_Tracking_System.pdf)
+- [Markdown source](Blockchain_Based_Supply_Chain_Tracking_System.md)
+- [Application workflow diagram](AI_Powered_Customer_Support_Flow1.png)  TO BE CHANGED OR DELETED
+
+The Markdown source includes references to the preserved screenshots:
+
+- LIST TO BE ENCLOSED 
 
 ---  
 
-## Publication files  
+## Preservation and Integrity  
 
-The original publication is provided in PDF format as the primary reading version. The original Markdown file and its associated figures and screenshots are also preserved as supplementary materials to retain the original publication structure and content.  
+> **Archived publication:** Originally published on Ready Tensor, this record is preserved unchanged after the platform’s announced December 2026 discontinuation. Its original URLs and references are retained for historical context.
 
-- **Primary reading format:** [Original publication (PDF)](Blockchain_Based_Supply_Chain_Tracking_System.pdf)
-- **Supplementary format:** [Original publication (Markdown)](Blockchain_Based_Supply_Chain_Tracking_System.md)
-
-The Markdown file should be viewed together with its associated original figures and screenshots, which are preserved in this folder.  
-
----
-  
-## Migration note
-
-Originally published on Ready Tensor (original publication URL: [Original Ready Tensor publication](https://app.readytensor.ai/publications/blockchain-based-supply-chain-tracking-system-QuETAHw4czgP).
-
-Following the announced discontinuation of the Ready Tensor platform in December 2026, this publication is being preserved on GitHub to maintain its accessibility and integrity.
-
-The original publication has been retained in its submitted PDF and Markdown formats. Its original references and URLs have also been preserved, including hyperlinks to resources that may no longer be accessible following the platform's discontinuation.
-
-The preserved files are provided for historical reference and continued accessibility. The original publication content has not been modified.
+---  
