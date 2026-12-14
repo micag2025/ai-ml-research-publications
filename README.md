@@ -43,13 +43,13 @@ This collection brings together my research and practical projects in Artificial
 1. [AI-Powered Customer Support Assistant with Anthropic Claude](publications/publication-01/)  
    - **Tags:** AI Agents, Anthropic Claude, API Integration, Conversational AI, Customer Support      Automation, Generative AI, Python, Streamlit, Tool Calling      
    - **Format:** PDF, Markdown       
-   - **GitHub:** [AI_Customer_Support_Assistant_Anthropic](https://github.com/micag2025/AI_Customer_Support_Assistant_Anthropic.git)
+   - **GitHub:** [AI_Customer_Support_Assistant_Anthropic.git](https://github.com/micag2025/AI_Customer_Support_Assistant_Anthropic.git)
       
 2. [Blockchain-Based Supply Chain Tracking System](publications/publication-02/)
     - **Tags:** Blockchain, Decentralized Application (DApp), Ethereum, ethers.js, MetaMask, React,  
 Sepolia, Smart Contract, Solidity, Supply Chain Management, Web3       
    - **Format:** PDF, Markdown       
-   - **GitHub:** [Supply_Chain_project](https://github.com/micag2025/Supply_Chain_project.git)
+   - **GitHub:** [Supply_Chain_project.git](https://github.com/micag2025/Supply_Chain_project.git)
          
 3. [Designing a Safe Multi-Agent Developer Assistant with Google ADK](publications/publication-03/)  
    - **Tags:** agent-development-kit, agent-orchestration, agent-routing, code-assistant, developer-intelligence, gemini-models, github, google-adk, huggingface, llm-agents, mcp, multi-agent-systems, 
@@ -80,10 +80,12 @@ open-source, tool-grounded-ai, web-ui
 
      
 7. [Agentic AI Developer Certification: LangGraph-Orchestrated Research Assistant for Ready Tensor](publications/publication-07/)
+      - **Tags:** AAIDC2025, AAIDC‑M2, Agentic AI, Agentic Systems, AI Agents, AI Orchestration, Certification Program, Graph Workflows, LangChain, LangGraph Agents, Tool-Argumented Agents, Tools    
+   - **Format:** PDF, Markdown         
+   - **GitHub:** [Agentic_AI_Developer_Certification_Project2.git](https://github.com/micag2025/Agentic_AI_Developer_Certification_Project2.git)  
    
-
-   
-8. [Agentic AI Developer Certification: RAG-based AI Assistant for Exploring Ready Tensor Publications](publications/publication-08/)    
+  
+9. [Agentic AI Developer Certification: RAG-based AI Assistant for Exploring Ready Tensor Publications](publications/publication-08/)    
 
 ---
 
