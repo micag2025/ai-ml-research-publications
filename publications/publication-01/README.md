@@ -1,34 +1,46 @@
-# AI-Powered Customer Support Assistant with Anthropic Claude  
+
+# AI-Powered Customer Support Assistant with Anthropic Claude
+
+A conversational AI customer-support prototype built with Anthropic Claude,
+Streamlit, and application-defined Python tools.  
+
+The following table provides the publication details, the original Ready Tensor
+reference, and the associated source repository. For the preserved files and
+screenshots, continue to [Reading the Publication](#reading-the-publication).
+
+| | |
+|---|---|
+| **Published** | November 20, 2026 |
+| **Original platform** | Ready Tensor |  
+| **Original publication (URL)** | [Ready Tensor publication](https://app.readytensor.ai/publications/ai-powered-customer-support-assistant-with-anthropic-claude-DZ4iE6vqqgEi8t5dMka1B) |  
+| **Source project/Associated GitHub repository** | [AI Customer Support Assistant – Anthropic](https://github.com/micag2025/AI_Customer_Support_Assistant_Anthropic.git) |
 
 ---  
 
-**Original publication platform:** Ready Tensor
+## Reading the Publication  
 
-**Original publication URL:** [Ready Tensor – Original Publication](https://app.readytensor.ai/publications/ai-powered-customer-support-assistant-with-anthropic-claude-DZ4iE6vqqgEi8t5dMka1B)
+Start with the **PDF** for the original publication in a complete, portable format.
+Use the **Markdown source** with the included workflow diagram and screenshots
+when you need to inspect or reuse the original material.  
 
-**Original publication date:** Nov 20, 2026
+- [PDF — recommended](AI_Powered_Customer_Support_Assistant_with_Anthropic_Claude.pdf)
+- [Markdown source](AI_Powered_Customer_Support_Assistant_with_Anthropic_Claude.md)
+- [Application workflow diagram](AI_Powered_Customer_Support_Flow1.png)
 
-**Associated GitHub repository:** [AI Customer Support Assistant – Anthropic](https://github.com/micag2025/AI_Customer_Support_Assistant_Anthropic.git)
+The Markdown source includes references to the preserved screenshots:
 
----
+- Customer lookup
+- Interface
+- Missing required information
+- Order cancellation
+- Order information
+- Refund eligibility
+- Shipping tracking
 
-## Publication files  
+## Preservation and Integrity  
 
-The original publication is provided in PDF format as the primary reading version. The original Markdown file and its associated figures and screenshots are also preserved as supplementary materials to retain the original publication structure and content.  
-
-- **Primary reading format**: [Original publication (PDF)](AI_Powered_Customer_Support_Assistant_with_Anthropic_Claude.pdf)  
-- **Supplementary format**: [Original publication (Markdown)](AI_Powered_Customer_Support_Assistant_with_Anthropic_Claude.md)
-
-The Markdown file should be viewed together with its associated original figures and screenshots, which are preserved in this folder.   
+> **Archived publication:** Originally published on Ready Tensor, this record is preserved unchanged after the platform’s announced December 2026 discontinuation. Its original URLs and references are retained for historical context.
 
 ---  
 
-## Migration note
 
-Originally published on Ready Tensor (original publication URL: [Original Ready Tensor publication](https://app.readytensor.ai/publications/ai-powered-customer-support-assistant-with-anthropic-claude-DZ4iE6vqqgEi8t5dMka1B)).
-
-Following the announced discontinuation of the Ready Tensor platform in December 2026, this publication is being preserved on GitHub to maintain its accessibility and integrity.
-
-The original publication has been retained in its submitted PDF and Markdown formats. Its original references and URLs have also been preserved, including hyperlinks to resources that may no longer be accessible following the platform's discontinuation.
-
-The preserved files are provided for historical reference and continued accessibility. The original publication content has not been modified.
