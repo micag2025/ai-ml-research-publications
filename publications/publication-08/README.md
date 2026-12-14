@@ -2,33 +2,40 @@
 
 **Tags:** AAIDC2025, Agentic AI, Certification Program, Chain-of-Thought, Document Assistant, LangChain, Question-Answering (QA), RAG, ReAct, Vector Databases
 
-**Original publication platform:** Ready Tensor
+The following table provides the publication details, the original Ready Tensor
+reference, and the associated source repository. For the preserved files and
+screenshots, continue to [Reading the Publication](#reading-the-publication).
 
-**Original publication URL:** [Ready Tensor – Original Publication](https://app.readytensor.ai/publications/agentic-ai-developer-certification-project-a-rag-based-ai-assistant-for-tensor-publication-explorer-iSUvjnognEEL)
+| | |
+|---|---|
+| **Published** | June 13, 2025 |
+| **Original platform** | Ready Tensor |  
+| **Original publication (URL)** | [Ready Tensor publication](https://app.readytensor.ai/publications/agentic-ai-developer-certification-project-a-rag-based-ai-assistant-for-tensor-publication-explorer-iSUvjnognEEL) |  
+| **Source project/Associated GitHub repository** | [Joshua-Abok/rag_apk.git](https://github.com/Joshua-Abok/rag_apk.git)   |
+| **Associated Dataset** | [Dataset associated](https://drive.google.com/drive/folders/1HAqLXL2W-sh8hqoBb1iSauJ_0wZVRxB9)   |
 
-**Original publication date:** Jun 13, 2025
+---  
 
-**Associated GitHub repository:** [GitHub repository URL](https://github.com/Joshua-Abok/rag_apk.git)  
+## Reading the Publication  
 
-**Associated Dataset:** [Dataset associated](https://drive.google.com/drive/folders/1HAqLXL2W-sh8hqoBb1iSauJ_0wZVRxB9)  
+Start with the **PDF** for the original publication in a complete, portable format.
+Use the **Markdown source** with the included workflow diagram and screenshots
+when you need to inspect or reuse the original material.  
+
+- [PDF — recommended](Agentic_AI_Developer_Certification_RAG_based_AI_assistant_for_Exploring_Ready_Tensor_Publications.pdf)
+- [Markdown source](Agentic_AI_Developer_Certification_RAG_based_AI_assistant_for_Exploring_Ready_Tensor_Publications.md)
+- [Application workflow diagram](AI_Powered_Customer_Support_Flow1.png) TO BE CHANGED OR DELETED
+
+The Markdown source includes references to the preserved screenshots:
+
+- LIST TO BE ENCLOSED
 
 ---
 
-## Publication files
+## Preservation and Integrity  
 
-- [Original publication (PDF)](Agentic_AI_Developer_Certification_RAG_based_AI_assistant_for_Exploring_Ready_Tensor_Publications.pdf)
-- [Original publication (Markdown)](Agentic_AI_Developer_Certification_RAG_based_AI_assistant_for_Exploring_Ready_Tensor_Publications.md)  
+> **Archived publication:** Originally published on Ready Tensor, this record is preserved unchanged after the platform’s announced December 2026 discontinuation. Its original URLs and references are retained for historical context.
 
----
-
-## Migration note
-
-Originally published on Ready Tensor (original publication URL: [Original Ready Tensor publication](https://app.readytensor.ai/publications/agentic-ai-developer-certification-project-a-rag-based-ai-assistant-for-tensor-publication-explorer-iSUvjnognEEL).
-
-Following the announced discontinuation of the Ready Tensor platform in December 2026, this publication is being preserved on GitHub to maintain its accessibility and integrity.
-
-The original publication has been retained in its submitted PDF and Markdown formats. Its original references and URLs have also been preserved, including hyperlinks to resources that may no longer be accessible following the platform's discontinuation.
-
-The preserved files are provided for historical reference and continued accessibility. The original publication content has not been modified.
+---  
 
 
