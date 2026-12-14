@@ -1,4 +1,6 @@
-# Agentic AI Developer Certification: RAG-based AI assistant for Exploring Ready Tensor Publications
+# Agentic AI Developer Certification: RAG-based AI assistant for Exploring Ready Tensor Publications  
+
+**Tags:** AAIDC2025, Agentic AI, Certification Program, Chain-of-Thought, Document Assistant, LangChain, Question-Answering (QA), RAG, ReAct, Vector Databases
 
 **Original publication platform:** Ready Tensor
 
