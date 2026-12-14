@@ -2,6 +2,8 @@
 
 ---  
 
+**Tags:** BART-large, Cost Optimization, Dialogue Summarization, GPU Inference, HighlightSum Dataset, Hugging Face, Inference Latency, Inference Metrics, Inference Performance, LLM Deployment, LLM Inference, Monitoring, Observability, PEFT, Production LLM Systems, Serverless Inference, W&B   
+
 **Original publication platform:** Ready Tensor
 
 **Original publication URL:** [Ready Tensor – Original Publication](https://app.readytensor.ai/publications/deploy-and-monitor-peft-bart-for-dialogue-summarization-jQ901ceuAeJT)
