@@ -28,12 +28,11 @@ when you need to inspect or reuse the original material.
 
 - [PDF — recommended](Blockchain_Based_Supply_Chain_Tracking_System.pdf)
 - [Markdown source](Blockchain_Based_Supply_Chain_Tracking_System.md)
-- [Application workflow diagram](AI_Powered_Customer_Support_Flow1.png)  TO BE CHANGED OR DELETED
+- [Workflow diagram](AI_Powered_Customer_Support_Flow1.png)  TO BE CHANGED OR DELETED
 
 
 The Markdown source documents the blockchain-based supply chain dApp, including its workflow, smart contract, implementation, wallet-role validation, and batch-management screenshots.  
 The Markdown source includes references to the following preserved screenshots: 
-- Cover Image,  
 - UI Interface   
 - Create and Read Batch
 - Ship Batch
