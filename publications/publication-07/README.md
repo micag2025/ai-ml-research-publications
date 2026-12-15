@@ -1,5 +1,7 @@
 # Agentic AI Developer Certification: LangGraph-Orchestrated Research Assistant for Ready Tensor  
 
+A Streamlit web app uses LangChain, LangGraph, and OpenAI to compare Ready Tensor publications, extract key attributes, aggregate trends, fact-check text, enrich context, and visualize agent workflows.  
+
 **Tags:** AAIDC2025, AAIDC‑M2, Agentic AI, Agentic Systems, AI Agents, AI Orchestration, Certification Program, Graph Workflows, LangChain, LangGraph Agents, Tool-Argumented Agents, Tools  
 
 The following table provides the publication details, the original Ready Tensor
@@ -22,12 +24,20 @@ Use the **Markdown source** with the included workflow diagram and screenshots
 when you need to inspect or reuse the original material.  
 
 - [PDF — recommended](Agentic_AI_Developer_Certification_LangGraph_Orchestrated_Research_Assistant_for_Ready_Tensor.pdf)
-- [Markdown source](Agentic_AI_Developer_Certification_LangGraph_Orchestrated_Research_Assistant_for_Ready_Tensor.md)  
-- [Application workflow diagram](AI_Powered_Customer_Support_Flow1.png)  TO BE CHANGED OR DELETED
+- [Markdown source](Agentic_AI_Developer_Certification_LangGraph_Orchestrated_Research_Assistant_for_Ready_Tensor.md)    
 
 The Markdown source includes references to the preserved screenshots:  
 
-- LIST TO BE ENCLOSED  
+- App.readytensor.ai
+- Publication_flowchart  
+- StateGraph    
+- initial_StreamLit_interface  
+- Streamlit_options_query_types  
+- Streamlit_example_usage1_processing  
+- Streamlit_summary_output_example_usage1  
+- Streamlit_fastcheck_output_example_usage1  
+- Message_saved_outputs_example_usage1  
+- Streamlit_example_outputs_example_usage1    
 
 ---  
 
