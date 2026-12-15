@@ -1,5 +1,7 @@
 # Agentic AI Developer Certification: RAG-based AI assistant for Exploring Ready Tensor Publications  
 
+The Ready Tensor Publication Explorer uses RAG, OpenAI embeddings, and semantic search to deliver accurate, context-aware answers to natural-language queries across Ready Tensor technical documentation.  
+
 **Tags:** AAIDC2025, Agentic AI, Certification Program, Chain-of-Thought, Document Assistant, LangChain, Question-Answering (QA), RAG, ReAct, Vector Databases
 
 The following table provides the publication details, the original Ready Tensor
@@ -28,7 +30,13 @@ when you need to inspect or reuse the original material.
 
 The Markdown source includes references to the preserved screenshots:
 
-- LIST TO BE ENCLOSED
+- ChatGPT_Image  
+- Flowchart_modified  
+- Output_ui_homepage  
+- Output_ui_search  
+- Output_ui_publication_details  
+- Localhost  
+- Output_ui_chat  
 
 ---
 
