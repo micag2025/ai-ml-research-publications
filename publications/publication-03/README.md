@@ -2,6 +2,8 @@
 
 ---    
 
+This project demonstrates how to design, orchestrate, and deploy a safe, tool‑grounded, multi‑agent developer assistant using Google Agent Development Kit (ADK) and Gemini models.  
+
 **Tags:** agent-development-kit, agent-orchestration, agent-routing, code-assistant, developer-intelligence, gemini-models, github, google-adk, huggingface, llm-agents, mcp, multi-agent-systems, 
 open-source, tool-grounded-ai, web-ui  
 
@@ -26,15 +28,25 @@ when you need to inspect or reuse the original material.
 
 - [PDF — recommended](Designing_a_Safe_Multi_Agent_Developer_Assistant_with_Google_ADK.pdf)
 - [Markdown source](Designing_a_Safe_Multi_Agent_Developer_Assistant_with_Google_ADK.md)
-- [Application workflow diagram](AI_Powered_Customer_Support_Flow1.png) TO BE CHANGED OR DELETED
+- [Application workflow diagram](Cover_image_publication.png)   
   
 ## Publication files  
 
 The original publication is provided in PDF format as the primary reading version. The original Markdown file and its associated figures and screenshots are also preserved as supplementary materials to retain the original publication structure and content.
 
-The Markdown source includes references to the preserved screenshots:  
+The Markdown source includes references to the preserved screenshots:   
+The Markdown source documents the safe multi-agent developer assistant, including its Google ADK architecture, specialist agents, routing, web UI, and implementation screenshots:  
 
-- LIST TO BE ENCLOSED 
+- UI_interface    
+- Aidevsearch_1  
+- Aidevseach_2  
+- Aidevsearch_3    
+- Code_agent_1  
+- Code_explain_agent_1  
+- Code_explain_agent_2   
+- Hf_agent_3  
+- Github_agent_1  
+- Github_agent_2  
 
 ---  
 
