@@ -26,9 +26,7 @@ Use the **Markdown source** with the included workflow diagram and screenshots
 when you need to inspect or reuse the original material.  
 
 - [PDF — recommended](Deploy_and_Monitor_PEFT_BART_for_Dialogue_Summarization.pdf) 
-- [Markdown source](Deploy_and_Monitor_PEFT_BART_for_Dialogue_Summarization.md)
-- [Application workflow diagram](AI_Powered_Customer_Support_Flow1.png) TO BE CHANGED OR DELETED
-
+- [Markdown source](Deploy_and_Monitor_PEFT_BART_for_Dialogue_Summarization.md)  
 
 
 ## Publication files  
@@ -38,9 +36,10 @@ The original publication is provided in PDF format as the primary reading versio
 - **Primary reading format:** [Original publication (PDF)](Deploy_and_Monitor_PEFT_BART_for_Dialogue_Summarization.pdf)  
 - **Supplementary format:** [Original publication (Markdown)](Deploy_and_Monitor_PEFT_BART_for_Dialogue_Summarization.md)
 
-The Markdown source includes references to the preserved screenshots:  
-
-- LIST TO BE ENLCOSED   
+The Markdown source includes references to the preserved screenshots: 
+- Workflow  
+- Interface  
+- Monitoring   
 
 ---  
 
