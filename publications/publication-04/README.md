@@ -1,6 +1,8 @@
 # Deploy and Monitor PEFT-BART for Dialogue Summarization  
 
 ---  
+The objective of this project is to deploy, evaluate, and monitor a fine-tuned BART dialogue summarization model trained on the HighlightSum dataset, providing a practical reference for ML engineers, MLOps practitioners, and data scientists interested in production LLM systems
+
 
 **Tags:** BART-large, Cost Optimization, Dialogue Summarization, GPU Inference, HighlightSum Dataset, Hugging Face, Inference Latency, Inference Metrics, Inference Performance, LLM Deployment, LLM Inference, Monitoring, Observability, PEFT, Production LLM Systems, Serverless Inference, W&B  
 
