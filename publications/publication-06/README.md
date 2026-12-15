@@ -1,4 +1,6 @@
-# Agentic AI Developer Certification: Production LangGraph-Orchestrated Research Assistant   
+# Agentic AI Developer Certification: Production LangGraph-Orchestrated Research Assistant  
+
+This production-ready LangGraph research assistant enhances safety, observability, deployment, and documentation through robust guardrails, monitoring, Streamlit and Docker delivery, cloud scalability, and transparent usage guidance.  
 
 **Tags:** AAIDC2025, Agentic AI, AI Agents, Deployment, Guardrails, LangChain, LangGraph, Multi-Agent Systems, Production Systems, Security, Streamlit, Testing, UI   
 
@@ -22,12 +24,13 @@ Use the **Markdown source** with the included workflow diagram and screenshots
 when you need to inspect or reuse the original material.  
 
 - [PDF — recommended](Agentic_AI_Developer_Certification_Production_LangGraph_Orchestrated_Research_Assistant.pdf)
-- [Markdown source](Agentic_AI_Developer_Certification_Production_LangGraph_Orchestrated_Research_Assistant.md)
-- [Application workflow diagram](AI_Powered_Customer_Support_Flow1.png)  TO BE CHANGED OR ENCLOSED
+- [Markdown source](Agentic_AI_Developer_Certification_Production_LangGraph_Orchestrated_Research_Assistant.md)  
 
 The Markdown source includes references to the preserved screenshots:  
 
-- LIST TO BE ENCLOSED 
+- Initial StreamLit Interface  
+- Streamlit Example Usage Processing  
+- Streamlit Example Usage Message Results    
 
 ---  
 
