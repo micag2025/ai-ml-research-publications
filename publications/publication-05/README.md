@@ -2,6 +2,8 @@
 
 ---  
 
+This project develops an efficient, deployable dialogue summarization model through benchmarking, LoRA/QLoRA fine-tuning on the multi-source HighlightSum dataset, and metric-based evaluation for real-world enterprise applications.  
+
 **Tags:** BART, BLEU, Dialogue Summarization, HighlightSum Dataset, Hugging Face Transformers, llm, LLM Deployment, llm fine tuning, LoRA, Model Benchmarking, Natural Language Processing, NLP Evaluation Metrics, Parameter Efficient Fine Tuning, QLoRA, ROUGE, Transformer Models, Weights and Biases (W&B)   
 
 The following table provides the publication details, the original Ready Tensor
@@ -26,11 +28,14 @@ when you need to inspect or reuse the original material.
 
 - [PDF — recommended](LLM_Engineering_and_Deployment_Certification_PEFT_of_BART_for_Dialogue_Summarization.pdf)  
 - [Markdown source](LLM_Engineering_and_Deployment_Certification_PEFT_of_BART_for_Dialogue_Summarization.md)  
-- [Application workflow diagram](AI_Powered_Customer_Support_Flow1.png)  TO BE CHANGED OR DELETED
 
 The Markdown source includes references to the preserved screenshots:  
 
-- LIST TO BE ENCLOSED  
+- Finetunung
+- Training-visualization  
+- Evaluating-visualization  
+- Gpu  
+- Deployment    
 
 ---  
 
