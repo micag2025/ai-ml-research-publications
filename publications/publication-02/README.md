@@ -2,6 +2,8 @@
 
 ---  
 
+This publication presents a Sepolia-tested, role-based blockchain dApp that tracks coffee batches through creation, shipping, and delivery using Solidity, MetaMask, React, and ethers.js.
+
 **Tags:** Blockchain, Decentralized Application (DApp), Ethereum, ethers.js, MetaMask, React,  
 Sepolia, Smart Contract, Solidity, Supply Chain Management, Web3 
 
@@ -28,9 +30,18 @@ when you need to inspect or reuse the original material.
 - [Markdown source](Blockchain_Based_Supply_Chain_Tracking_System.md)
 - [Application workflow diagram](AI_Powered_Customer_Support_Flow1.png)  TO BE CHANGED OR DELETED
 
-The Markdown source includes references to the preserved screenshots:
 
-- LIST TO BE ENCLOSED 
+The Markdown source documents the blockchain-based supply chain dApp, including its workflow, smart contract, implementation, wallet-role validation, and batch-management screenshots.  
+The Markdown source includes references to the following preserved screenshots: 
+- Cover Image,  
+- UI Interface   
+- Create and Read Batch
+- Ship Batch
+- Updated Ship Batch Table
+- Deliver Batch
+- Updated Deliver Batch Table
+- Invalid Wallet Role
+- Non-Existing Batch  
 
 ---  
 
